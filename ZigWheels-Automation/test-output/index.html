@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-ZigWheels_Test_Suite" class="navigator-link">
+              <span class="suite-name border-passed">ZigWheels Test Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-ZigWheels_Test_Suite" class="navigator-link ">
+                    <span>C:\Users\2478759\Desktop\Final Project\ZigWheels-Automation\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-ZigWheels_Test_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-ZigWheels_Test_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-ZigWheels_Test_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-ZigWheels_Test_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-ZigWheels_Test_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-ZigWheels_Test_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">20 methods,   20 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-ZigWheels_Test_Suite" class="hide-methods passed suite-ZigWheels_Test_Suite"> (hide)</a> <!-- hide-methods passed suite-ZigWheels_Test_Suite -->
+                      <a href="#" panel-name="suite-ZigWheels_Test_Suite" class="show-methods passed suite-ZigWheels_Test_Suite"> (show)</a> <!-- show-methods passed suite-ZigWheels_Test_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-ZigWheels_Test_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.UpcomingBikesTest" class="method navigator-link" hash-for-method="bikesUnder4Lakh">bikesUnder4Lakh</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.InvalidLoginTest" class="method navigator-link" hash-for-method="captureErrorMessage">captureErrorMessage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.UpcomingBikesTest" class="method navigator-link" hash-for-method="checkIfBikesUnderFourLakhExist">checkIfBikesUnderFourLakhExist</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.SearchBikeTest" class="method navigator-link" hash-for-method="displayBikeDetails">displayBikeDetails</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.UsedCarsTest" class="method navigator-link" hash-for-method="displayPopularModels">displayPopularModels</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.SearchBikeTest" class="method navigator-link" hash-for-method="verifyBikeDetailsPage">verifyBikeDetailsPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.SearchBikeTest" class="method navigator-link" hash-for-method="verifyBikePrice">verifyBikePrice</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.UsedCarsTest" class="method navigator-link" hash-for-method="verifyChennaiSelected">verifyChennaiSelected</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.InvalidLoginTest" class="method navigator-link" hash-for-method="verifyGoogleWindowOpens">verifyGoogleWindowOpens</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.SearchBikeTest" class="method navigator-link" hash-for-method="verifyHomePage">verifyHomePage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.InvalidLoginTest" class="method navigator-link" hash-for-method="verifyHomePage">verifyHomePage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.UpcomingBikesTest" class="method navigator-link" hash-for-method="verifyHomePage">verifyHomePage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.UsedCarsTest" class="method navigator-link" hash-for-method="verifyHomePage">verifyHomePage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.UpcomingBikesTest" class="method navigator-link" hash-for-method="verifyIfFilterApplied">verifyIfFilterApplied</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.InvalidLoginTest" class="method navigator-link" hash-for-method="verifyInvalidEmailError">verifyInvalidEmailError</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.InvalidLoginTest" class="method navigator-link" hash-for-method="verifyLoginPopup">verifyLoginPopup</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.UsedCarsTest" class="method navigator-link" hash-for-method="verifyPopularModelsExist">verifyPopularModelsExist</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.SearchBikeTest" class="method navigator-link" hash-for-method="verifySearchResults">verifySearchResults</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.UpcomingBikesTest" class="method navigator-link" hash-for-method="verifyUpcomingBikesPage">verifyUpcomingBikesPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-ZigWheels_Test_Suite" title="tests.UsedCarsTest" class="method navigator-link" hash-for-method="verifyUsedCarsPage">verifyUsedCarsPage</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-ZigWheels_Test_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-ZigWheels_Test_Suite" class="panel ZigWheels_Test_Suite">
+          <div class="suite-ZigWheels_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.UpcomingBikesTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="bikesUnder4Lakh">
+                  </a> <!-- bikesUnder4Lakh -->
+                  <span class="method-name">bikesUnder4Lakh</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="checkIfBikesUnderFourLakhExist">
+                  </a> <!-- checkIfBikesUnderFourLakhExist -->
+                  <span class="method-name">checkIfBikesUnderFourLakhExist</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHomePage">
+                  </a> <!-- verifyHomePage -->
+                  <span class="method-name">verifyHomePage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyIfFilterApplied">
+                  </a> <!-- verifyIfFilterApplied -->
+                  <span class="method-name">verifyIfFilterApplied</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUpcomingBikesPage">
+                  </a> <!-- verifyUpcomingBikesPage -->
+                  <span class="method-name">verifyUpcomingBikesPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ZigWheels_Test_Suite-class-passed -->
+          <div class="suite-ZigWheels_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.UsedCarsTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="displayPopularModels">
+                  </a> <!-- displayPopularModels -->
+                  <span class="method-name">displayPopularModels</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyChennaiSelected">
+                  </a> <!-- verifyChennaiSelected -->
+                  <span class="method-name">verifyChennaiSelected</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHomePage">
+                  </a> <!-- verifyHomePage -->
+                  <span class="method-name">verifyHomePage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPopularModelsExist">
+                  </a> <!-- verifyPopularModelsExist -->
+                  <span class="method-name">verifyPopularModelsExist</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyUsedCarsPage">
+                  </a> <!-- verifyUsedCarsPage -->
+                  <span class="method-name">verifyUsedCarsPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ZigWheels_Test_Suite-class-passed -->
+          <div class="suite-ZigWheels_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.InvalidLoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="captureErrorMessage">
+                  </a> <!-- captureErrorMessage -->
+                  <span class="method-name">captureErrorMessage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyGoogleWindowOpens">
+                  </a> <!-- verifyGoogleWindowOpens -->
+                  <span class="method-name">verifyGoogleWindowOpens</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHomePage">
+                  </a> <!-- verifyHomePage -->
+                  <span class="method-name">verifyHomePage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyInvalidEmailError">
+                  </a> <!-- verifyInvalidEmailError -->
+                  <span class="method-name">verifyInvalidEmailError</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLoginPopup">
+                  </a> <!-- verifyLoginPopup -->
+                  <span class="method-name">verifyLoginPopup</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ZigWheels_Test_Suite-class-passed -->
+          <div class="suite-ZigWheels_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.SearchBikeTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="displayBikeDetails">
+                  </a> <!-- displayBikeDetails -->
+                  <span class="method-name">displayBikeDetails</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyBikeDetailsPage">
+                  </a> <!-- verifyBikeDetailsPage -->
+                  <span class="method-name">verifyBikeDetailsPage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyBikePrice">
+                  </a> <!-- verifyBikePrice -->
+                  <span class="method-name">verifyBikePrice</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyHomePage">
+                  </a> <!-- verifyHomePage -->
+                  <span class="method-name">verifyHomePage</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifySearchResults">
+                  </a> <!-- verifySearchResults -->
+                  <span class="method-name">verifySearchResults</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-ZigWheels_Test_Suite-class-passed -->
+        </div> <!-- panel ZigWheels_Test_Suite -->
+        <div panel-name="test-xml-ZigWheels_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\2478759\Desktop\Final Project\ZigWheels-Automation\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;ZigWheels Test Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;ZigWheels Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.UpcomingBikesTest&quot;/&gt;
+      &lt;class name=&quot;tests.UsedCarsTest&quot;/&gt;
+      &lt;class name=&quot;tests.InvalidLoginTest&quot;/&gt;
+      &lt;class name=&quot;tests.SearchBikeTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- ZigWheels Tests --&gt;
+&lt;/suite&gt; &lt;!-- ZigWheels Test Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-ZigWheels_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for ZigWheels Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">ZigWheels Tests (4 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-ZigWheels_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for ZigWheels Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-ZigWheels_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for ZigWheels Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_ZigWheels_Test_Suite');
+function tableData_ZigWheels_Test_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(20);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'verifySearchResults')
+data.setCell(0, 2, 'tests.SearchBikeTest')
+data.setCell(0, 3, 3104);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'verifyUsedCarsPage')
+data.setCell(1, 2, 'tests.UsedCarsTest')
+data.setCell(1, 3, 3098);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'verifyInvalidEmailError')
+data.setCell(2, 2, 'tests.InvalidLoginTest')
+data.setCell(2, 3, 2923);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'verifyUpcomingBikesPage')
+data.setCell(3, 2, 'tests.UpcomingBikesTest')
+data.setCell(3, 3, 2483);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'verifyGoogleWindowOpens')
+data.setCell(4, 2, 'tests.InvalidLoginTest')
+data.setCell(4, 3, 2279);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'checkIfBikesUnderFourLakhExist')
+data.setCell(5, 2, 'tests.UpcomingBikesTest')
+data.setCell(5, 3, 2053);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'bikesUnder4Lakh')
+data.setCell(6, 2, 'tests.UpcomingBikesTest')
+data.setCell(6, 3, 1600);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyIfFilterApplied')
+data.setCell(7, 2, 'tests.UpcomingBikesTest')
+data.setCell(7, 3, 758);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'verifyLoginPopup')
+data.setCell(8, 2, 'tests.InvalidLoginTest')
+data.setCell(8, 3, 701);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'verifyPopularModelsExist')
+data.setCell(9, 2, 'tests.UsedCarsTest')
+data.setCell(9, 3, 318);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'displayBikeDetails')
+data.setCell(10, 2, 'tests.SearchBikeTest')
+data.setCell(10, 3, 284);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'verifyChennaiSelected')
+data.setCell(11, 2, 'tests.UsedCarsTest')
+data.setCell(11, 3, 220);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'displayPopularModels')
+data.setCell(12, 2, 'tests.UsedCarsTest')
+data.setCell(12, 3, 216);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'captureErrorMessage')
+data.setCell(13, 2, 'tests.InvalidLoginTest')
+data.setCell(13, 3, 119);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'verifyBikePrice')
+data.setCell(14, 2, 'tests.SearchBikeTest')
+data.setCell(14, 3, 117);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'verifyHomePage')
+data.setCell(15, 2, 'tests.UpcomingBikesTest')
+data.setCell(15, 3, 79);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'verifyHomePage')
+data.setCell(16, 2, 'tests.InvalidLoginTest')
+data.setCell(16, 3, 29);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'verifyBikeDetailsPage')
+data.setCell(17, 2, 'tests.SearchBikeTest')
+data.setCell(17, 3, 14);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'verifyHomePage')
+data.setCell(18, 2, 'tests.UsedCarsTest')
+data.setCell(18, 3, 14);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'verifyHomePage')
+data.setCell(19, 2, 'tests.SearchBikeTest')
+data.setCell(19, 3, 12);
+window.suiteTableData['ZigWheels_Test_Suite']= { tableData: data, tableDiv: 'times-div-ZigWheels_Test_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 20 seconds</span>
+              <div id="times-div-ZigWheels_Test_Suite">
+              </div> <!-- times-div-ZigWheels_Test_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-ZigWheels_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for ZigWheels Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-ZigWheels_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">3 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.UsedCarsTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">afterSuite</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.InvalidLoginTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">afterSuite</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">tests.SearchBikeTest</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">afterSuite</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-ZigWheels_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.UpcomingBikesTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-class before">
+                <span class="method-name">initPages</span>
+                <span class="method-start">7589 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">verifyHomePage</span>
+                <span class="method-start">7663 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyHomePage status=SUCCESS method=UpcomingBikesTest.verifyHomePage()[pri:0, inst...)</span>
+                <span class="method-start">7748 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">verifyUpcomingBikesPage</span>
+                <span class="method-start">7759 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyUpcomingBikesPage status=SUCCESS method=UpcomingBikesTest.verifyUpcomingBikes...)</span>
+                <span class="method-start">10245 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">verifyIfFilterApplied</span>
+                <span class="method-start">10248 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyIfFilterApplied status=SUCCESS method=UpcomingBikesTest.verifyIfFilterApplied...)</span>
+                <span class="method-start">11010 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">checkIfBikesUnderFourLakhExist</span>
+                <span class="method-start">11016 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=checkIfBikesUnderFourLakhExist status=SUCCESS method=UpcomingBikesTest.checkIfBikes...)</span>
+                <span class="method-start">13069 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">bikesUnder4Lakh</span>
+                <span class="method-start">13085 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">14685 ms</span>
+              </div> <!-- configuration-class after -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=bikesUnder4Lakh status=SUCCESS method=UpcomingBikesTest.bikesUnder4Lakh()[pri:0, in...)</span>
+                <span class="method-start">14685 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.UsedCarsTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">20423 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-class before">
+                <span class="method-name">initPages</span>
+                <span class="method-start">26867 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">verifyHomePage</span>
+                <span class="method-start">26869 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyUsedCarsPage</span>
+                <span class="method-start">26886 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyHomePage status=SUCCESS method=UsedCarsTest.verifyHomePage()[pri:0, instance:...)</span>
+                <span class="method-start">26886 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyUsedCarsPage status=SUCCESS method=UsedCarsTest.verifyUsedCarsPage()[pri:0, i...)</span>
+                <span class="method-start">29985 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">verifyChennaiSelected</span>
+                <span class="method-start">29987 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyChennaiSelected status=SUCCESS method=UsedCarsTest.verifyChennaiSelected()[pr...)</span>
+                <span class="method-start">30209 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">verifyPopularModelsExist</span>
+                <span class="method-start">30211 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyPopularModelsExist status=SUCCESS method=UsedCarsTest.verifyPopularModelsExis...)</span>
+                <span class="method-start">30530 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">displayPopularModels</span>
+                <span class="method-start">30531 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=displayPopularModels status=SUCCESS method=UsedCarsTest.displayPopularModels()[pri:...)</span>
+                <span class="method-start">30747 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">30747 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.InvalidLoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">36009 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-class before">
+                <span class="method-name">initPages</span>
+                <span class="method-start">42488 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">verifyHomePage</span>
+                <span class="method-start">42497 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyHomePage status=SUCCESS method=InvalidLoginTest.verifyHomePage()[pri:0, insta...)</span>
+                <span class="method-start">42530 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">verifyLoginPopup</span>
+                <span class="method-start">42535 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyLoginPopup status=SUCCESS method=InvalidLoginTest.verifyLoginPopup()[pri:0, i...)</span>
+                <span class="method-start">43239 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">verifyGoogleWindowOpens</span>
+                <span class="method-start">43242 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyGoogleWindowOpens status=SUCCESS method=InvalidLoginTest.verifyGoogleWindowOp...)</span>
+                <span class="method-start">45524 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">verifyInvalidEmailError</span>
+                <span class="method-start">45527 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyInvalidEmailError status=SUCCESS method=InvalidLoginTest.verifyInvalidEmailEr...)</span>
+                <span class="method-start">48452 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">captureErrorMessage</span>
+                <span class="method-start">48454 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=captureErrorMessage status=SUCCESS method=InvalidLoginTest.captureErrorMessage()[pr...)</span>
+                <span class="method-start">48577 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">48579 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.SearchBikeTest</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">53986 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="configuration-class before">
+                <span class="method-name">initPages</span>
+                <span class="method-start">59850 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">verifyHomePage</span>
+                <span class="method-start">59854 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyHomePage status=SUCCESS method=SearchBikeTest.verifyHomePage()[pri:0, instanc...)</span>
+                <span class="method-start">59866 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">verifySearchResults</span>
+                <span class="method-start">59876 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifySearchResults status=SUCCESS method=SearchBikeTest.verifySearchResults()[pri:...)</span>
+                <span class="method-start">62982 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">verifyBikeDetailsPage</span>
+                <span class="method-start">62987 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyBikeDetailsPage status=SUCCESS method=SearchBikeTest.verifyBikeDetailsPage()[...)</span>
+                <span class="method-start">63002 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">verifyBikePrice</span>
+                <span class="method-start">63005 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=verifyBikePrice status=SUCCESS method=SearchBikeTest.verifyBikePrice()[pri:0, insta...)</span>
+                <span class="method-start">63124 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="test-method">
+                <span class="method-name">displayBikeDetails</span>
+                <span class="method-start">63126 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">captureFailure([TestResult name=displayBikeDetails status=SUCCESS method=SearchBikeTest.displayBikeDetails()[pri:0,...)</span>
+                <span class="method-start">63413 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">63415 ms</span>
+              </div> <!-- configuration-class after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.UpcomingBikesTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite after">
+                <span class="method-name">afterSuite</span>
+                <span class="method-start">68619 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

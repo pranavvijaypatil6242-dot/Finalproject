@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="20" passed="20" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-07T17:50:11 IST" name="ZigWheels Test Suite" finished-at="2026-05-07T17:51:19 IST" duration-ms="68624">
+    <groups>
+    </groups>
+    <test started-at="2026-05-07T17:50:11 IST" name="ZigWheels Tests" finished-at="2026-05-07T17:51:19 IST" duration-ms="68624">
+      <class name="tests.UsedCarsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.UsedCarsTest@2aceadd4]" started-at="2026-05-07T17:50:31 IST" name="setUp" finished-at="2026-05-07T17:50:38 IST" duration-ms="6444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPages()[pri:0, instance:tests.UsedCarsTest@2aceadd4]" started-at="2026-05-07T17:50:38 IST" name="initPages" finished-at="2026-05-07T17:50:38 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="verifyHomePage()[pri:0, instance:tests.UsedCarsTest@2aceadd4]" started-at="2026-05-07T17:50:38 IST" name="verifyHomePage" finished-at="2026-05-07T17:50:38 IST" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePage -->
+        <test-method signature="verifyUsedCarsPage()[pri:0, instance:tests.UsedCarsTest@2aceadd4]" started-at="2026-05-07T17:50:38 IST" name="verifyUsedCarsPage" finished-at="2026-05-07T17:50:41 IST" depends-on-methods="tests.UsedCarsTest.verifyHomePage" duration-ms="3098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUsedCarsPage -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.UsedCarsTest@2aceadd4]" started-at="2026-05-07T17:50:38 IST" name="captureFailure" finished-at="2026-05-07T17:50:38 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyHomePage status=SUCCESS method=UsedCarsTest.verifyHomePage()[pri:0, instance:tests.UsedCarsTest@2aceadd4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.UsedCarsTest@2aceadd4]" started-at="2026-05-07T17:50:41 IST" name="captureFailure" finished-at="2026-05-07T17:50:41 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUsedCarsPage status=SUCCESS method=UsedCarsTest.verifyUsedCarsPage()[pri:0, instance:tests.UsedCarsTest@2aceadd4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="verifyChennaiSelected()[pri:0, instance:tests.UsedCarsTest@2aceadd4]" started-at="2026-05-07T17:50:41 IST" name="verifyChennaiSelected" finished-at="2026-05-07T17:50:41 IST" depends-on-methods="tests.UsedCarsTest.verifyUsedCarsPage" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyChennaiSelected -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.UsedCarsTest@2aceadd4]" started-at="2026-05-07T17:50:41 IST" name="captureFailure" finished-at="2026-05-07T17:50:41 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyChennaiSelected status=SUCCESS method=UsedCarsTest.verifyChennaiSelected()[pri:0, instance:tests.UsedCarsTest@2aceadd4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="verifyPopularModelsExist()[pri:0, instance:tests.UsedCarsTest@2aceadd4]" started-at="2026-05-07T17:50:41 IST" name="verifyPopularModelsExist" finished-at="2026-05-07T17:50:41 IST" depends-on-methods="tests.UsedCarsTest.verifyChennaiSelected" duration-ms="318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyPopularModelsExist -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.UsedCarsTest@2aceadd4]" started-at="2026-05-07T17:50:41 IST" name="captureFailure" finished-at="2026-05-07T17:50:41 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyPopularModelsExist status=SUCCESS method=UsedCarsTest.verifyPopularModelsExist()[pri:0, instance:tests.UsedCarsTest@2aceadd4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="displayPopularModels()[pri:0, instance:tests.UsedCarsTest@2aceadd4]" started-at="2026-05-07T17:50:41 IST" name="displayPopularModels" finished-at="2026-05-07T17:50:42 IST" depends-on-methods="tests.UsedCarsTest.verifyPopularModelsExist" duration-ms="216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- displayPopularModels -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.UsedCarsTest@2aceadd4]" started-at="2026-05-07T17:50:42 IST" name="captureFailure" finished-at="2026-05-07T17:50:42 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=displayPopularModels status=SUCCESS method=UsedCarsTest.displayPopularModels()[pri:0, instance:tests.UsedCarsTest@2aceadd4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.UsedCarsTest@2aceadd4]" started-at="2026-05-07T17:50:42 IST" name="tearDown" finished-at="2026-05-07T17:50:47 IST" duration-ms="5261" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.UsedCarsTest -->
+      <class name="tests.UpcomingBikesTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:50:11 IST" name="setUp" finished-at="2026-05-07T17:50:18 IST" duration-ms="7588" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPages()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:50:18 IST" name="initPages" finished-at="2026-05-07T17:50:18 IST" duration-ms="32" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="verifyHomePage()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:50:18 IST" name="verifyHomePage" finished-at="2026-05-07T17:50:19 IST" duration-ms="79" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePage -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:50:19 IST" name="captureFailure" finished-at="2026-05-07T17:50:19 IST" duration-ms="5" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyHomePage status=SUCCESS method=UpcomingBikesTest.verifyHomePage()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="verifyUpcomingBikesPage()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:50:19 IST" name="verifyUpcomingBikesPage" finished-at="2026-05-07T17:50:21 IST" depends-on-methods="tests.UpcomingBikesTest.verifyHomePage" duration-ms="2483" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUpcomingBikesPage -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:50:21 IST" name="captureFailure" finished-at="2026-05-07T17:50:21 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUpcomingBikesPage status=SUCCESS method=UpcomingBikesTest.verifyUpcomingBikesPage()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="verifyIfFilterApplied()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:50:21 IST" name="verifyIfFilterApplied" finished-at="2026-05-07T17:50:22 IST" depends-on-methods="tests.UpcomingBikesTest.verifyUpcomingBikesPage" duration-ms="758" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyIfFilterApplied -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:50:22 IST" name="captureFailure" finished-at="2026-05-07T17:50:22 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyIfFilterApplied status=SUCCESS method=UpcomingBikesTest.verifyIfFilterApplied()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="checkIfBikesUnderFourLakhExist()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:50:22 IST" name="checkIfBikesUnderFourLakhExist" finished-at="2026-05-07T17:50:24 IST" depends-on-methods="tests.UpcomingBikesTest.verifyIfFilterApplied" duration-ms="2053" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkIfBikesUnderFourLakhExist -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:50:24 IST" name="captureFailure" finished-at="2026-05-07T17:50:24 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkIfBikesUnderFourLakhExist status=SUCCESS method=UpcomingBikesTest.checkIfBikesUnderFourLakhExist()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="bikesUnder4Lakh()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:50:24 IST" name="bikesUnder4Lakh" finished-at="2026-05-07T17:50:25 IST" depends-on-methods="tests.UpcomingBikesTest.checkIfBikesUnderFourLakhExist" duration-ms="1600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bikesUnder4Lakh -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:50:25 IST" name="captureFailure" finished-at="2026-05-07T17:50:25 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=bikesUnder4Lakh status=SUCCESS method=UpcomingBikesTest.bikesUnder4Lakh()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:50:25 IST" name="tearDown" finished-at="2026-05-07T17:50:31 IST" duration-ms="5738" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:tests.UpcomingBikesTest@55fe41ea]" started-at="2026-05-07T17:51:19 IST" name="afterSuite" finished-at="2026-05-07T17:51:20 IST" duration-ms="242" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- tests.UpcomingBikesTest -->
+      <class name="tests.SearchBikeTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SearchBikeTest@3a52dba3]" started-at="2026-05-07T17:51:05 IST" name="setUp" finished-at="2026-05-07T17:51:11 IST" duration-ms="5863" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPages()[pri:0, instance:tests.SearchBikeTest@3a52dba3]" started-at="2026-05-07T17:51:11 IST" name="initPages" finished-at="2026-05-07T17:51:11 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="verifyHomePage()[pri:0, instance:tests.SearchBikeTest@3a52dba3]" started-at="2026-05-07T17:51:11 IST" name="verifyHomePage" finished-at="2026-05-07T17:51:11 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePage -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.SearchBikeTest@3a52dba3]" started-at="2026-05-07T17:51:11 IST" name="captureFailure" finished-at="2026-05-07T17:51:11 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyHomePage status=SUCCESS method=SearchBikeTest.verifyHomePage()[pri:0, instance:tests.SearchBikeTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="verifySearchResults()[pri:0, instance:tests.SearchBikeTest@3a52dba3]" started-at="2026-05-07T17:51:11 IST" name="verifySearchResults" finished-at="2026-05-07T17:51:14 IST" depends-on-methods="tests.SearchBikeTest.verifyHomePage" duration-ms="3104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySearchResults -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.SearchBikeTest@3a52dba3]" started-at="2026-05-07T17:51:14 IST" name="captureFailure" finished-at="2026-05-07T17:51:14 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifySearchResults status=SUCCESS method=SearchBikeTest.verifySearchResults()[pri:0, instance:tests.SearchBikeTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="verifyBikeDetailsPage()[pri:0, instance:tests.SearchBikeTest@3a52dba3]" started-at="2026-05-07T17:51:14 IST" name="verifyBikeDetailsPage" finished-at="2026-05-07T17:51:14 IST" depends-on-methods="tests.SearchBikeTest.verifySearchResults" duration-ms="14" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBikeDetailsPage -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.SearchBikeTest@3a52dba3]" started-at="2026-05-07T17:51:14 IST" name="captureFailure" finished-at="2026-05-07T17:51:14 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyBikeDetailsPage status=SUCCESS method=SearchBikeTest.verifyBikeDetailsPage()[pri:0, instance:tests.SearchBikeTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="verifyBikePrice()[pri:0, instance:tests.SearchBikeTest@3a52dba3]" started-at="2026-05-07T17:51:14 IST" name="verifyBikePrice" finished-at="2026-05-07T17:51:14 IST" depends-on-methods="tests.SearchBikeTest.verifyBikeDetailsPage" duration-ms="117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBikePrice -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.SearchBikeTest@3a52dba3]" started-at="2026-05-07T17:51:14 IST" name="captureFailure" finished-at="2026-05-07T17:51:14 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyBikePrice status=SUCCESS method=SearchBikeTest.verifyBikePrice()[pri:0, instance:tests.SearchBikeTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="displayBikeDetails()[pri:0, instance:tests.SearchBikeTest@3a52dba3]" started-at="2026-05-07T17:51:14 IST" name="displayBikeDetails" finished-at="2026-05-07T17:51:14 IST" depends-on-methods="tests.SearchBikeTest.verifyBikePrice" duration-ms="284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- displayBikeDetails -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.SearchBikeTest@3a52dba3]" started-at="2026-05-07T17:51:14 IST" name="captureFailure" finished-at="2026-05-07T17:51:14 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=displayBikeDetails status=SUCCESS method=SearchBikeTest.displayBikeDetails()[pri:0, instance:tests.SearchBikeTest@3a52dba3] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SearchBikeTest@3a52dba3]" started-at="2026-05-07T17:51:14 IST" name="tearDown" finished-at="2026-05-07T17:51:19 IST" duration-ms="5175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.SearchBikeTest -->
+      <class name="tests.InvalidLoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.InvalidLoginTest@24aed80c]" started-at="2026-05-07T17:50:47 IST" name="setUp" finished-at="2026-05-07T17:50:53 IST" duration-ms="6479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="initPages()[pri:0, instance:tests.InvalidLoginTest@24aed80c]" started-at="2026-05-07T17:50:53 IST" name="initPages" finished-at="2026-05-07T17:50:53 IST" duration-ms="7" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="verifyHomePage()[pri:0, instance:tests.InvalidLoginTest@24aed80c]" started-at="2026-05-07T17:50:53 IST" name="verifyHomePage" finished-at="2026-05-07T17:50:53 IST" duration-ms="29" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyHomePage -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.InvalidLoginTest@24aed80c]" started-at="2026-05-07T17:50:53 IST" name="captureFailure" finished-at="2026-05-07T17:50:53 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyHomePage status=SUCCESS method=InvalidLoginTest.verifyHomePage()[pri:0, instance:tests.InvalidLoginTest@24aed80c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="verifyLoginPopup()[pri:0, instance:tests.InvalidLoginTest@24aed80c]" started-at="2026-05-07T17:50:53 IST" name="verifyLoginPopup" finished-at="2026-05-07T17:50:54 IST" depends-on-methods="tests.InvalidLoginTest.verifyHomePage" duration-ms="701" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginPopup -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.InvalidLoginTest@24aed80c]" started-at="2026-05-07T17:50:54 IST" name="captureFailure" finished-at="2026-05-07T17:50:54 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyLoginPopup status=SUCCESS method=InvalidLoginTest.verifyLoginPopup()[pri:0, instance:tests.InvalidLoginTest@24aed80c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="verifyGoogleWindowOpens()[pri:0, instance:tests.InvalidLoginTest@24aed80c]" started-at="2026-05-07T17:50:54 IST" name="verifyGoogleWindowOpens" finished-at="2026-05-07T17:50:56 IST" depends-on-methods="tests.InvalidLoginTest.verifyLoginPopup" duration-ms="2279" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyGoogleWindowOpens -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.InvalidLoginTest@24aed80c]" started-at="2026-05-07T17:50:56 IST" name="captureFailure" finished-at="2026-05-07T17:50:56 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyGoogleWindowOpens status=SUCCESS method=InvalidLoginTest.verifyGoogleWindowOpens()[pri:0, instance:tests.InvalidLoginTest@24aed80c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="verifyInvalidEmailError()[pri:0, instance:tests.InvalidLoginTest@24aed80c]" started-at="2026-05-07T17:50:56 IST" name="verifyInvalidEmailError" finished-at="2026-05-07T17:50:59 IST" depends-on-methods="tests.InvalidLoginTest.verifyGoogleWindowOpens" duration-ms="2923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyInvalidEmailError -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.InvalidLoginTest@24aed80c]" started-at="2026-05-07T17:50:59 IST" name="captureFailure" finished-at="2026-05-07T17:50:59 IST" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyInvalidEmailError status=SUCCESS method=InvalidLoginTest.verifyInvalidEmailError()[pri:0, instance:tests.InvalidLoginTest@24aed80c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method signature="captureErrorMessage()[pri:0, instance:tests.InvalidLoginTest@24aed80c]" started-at="2026-05-07T17:50:59 IST" name="captureErrorMessage" finished-at="2026-05-07T17:50:59 IST" depends-on-methods="tests.InvalidLoginTest.verifyInvalidEmailError" duration-ms="119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureErrorMessage -->
+        <test-method is-config="true" signature="captureFailure(org.testng.ITestResult)[pri:0, instance:tests.InvalidLoginTest@24aed80c]" started-at="2026-05-07T17:50:59 IST" name="captureFailure" finished-at="2026-05-07T17:50:59 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=captureErrorMessage status=SUCCESS method=InvalidLoginTest.captureErrorMessage()[pri:0, instance:tests.InvalidLoginTest@24aed80c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- captureFailure -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.InvalidLoginTest@24aed80c]" started-at="2026-05-07T17:50:59 IST" name="tearDown" finished-at="2026-05-07T17:51:05 IST" duration-ms="5406" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.InvalidLoginTest -->
+    </test> <!-- ZigWheels Tests -->
+  </suite> <!-- ZigWheels Test Suite -->
+</testng-results>
